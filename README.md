@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Sobre mim
+## 🧑‍💻 Sobre mim
 
 Sou estudante de desenvolvimento web com foco em criação de interfaces e soluções modernas. Atualmente curso faculdade na área de tecnologia e estou em constante evolução, desenvolvendo projetos e aprimorando minhas habilidades técnicas.
 

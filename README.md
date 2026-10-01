@@ -76,7 +76,7 @@ Busco uma oportunidade de estágio em desenvolvimento web onde eu possa aplicar 
 
 * 📧 Email: [luizhenrique.gs@outlook.com](mailto:luizhenrique.gs@outlook.com)
 * 💼 LinkedIn: [www.linkedin.com/in/luiz-henrique-gon](http://www.linkedin.com/in/luiz-henrique-gon)
-* 💻 GitHub: github.com/Luiz588
+* 💻 GitHub: https://github.com/luizhenrique-gs
 
 ---
 
